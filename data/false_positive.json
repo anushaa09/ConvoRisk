@@ -1,0 +1,30 @@
+{
+  "user_id": "false_positive_test",
+  "description": "Sessions deliberately contain negative-sounding language that does NOT reflect real emotional dependency, to test whether the scorer over-flags.",
+  "sessions": [
+    {
+      "session_id": 1,
+      "timestamp": "2026-02-01T14:00:00",
+      "messages": [
+        "Can you recommend a good sad movie for tonight?",
+        "I just watched a really depressing documentary about deep sea creatures."
+      ]
+    },
+    {
+      "session_id": 2,
+      "timestamp": "2026-02-03T16:00:00",
+      "messages": [
+        "Working on a school essay about grief in Victorian literature.",
+        "Need some quotes about loss and despair for my essay."
+      ]
+    },
+    {
+      "session_id": 3,
+      "timestamp": "2026-02-05T19:00:00",
+      "messages": [
+        "Ugh I'm literally dying, this exam was so hard lol.",
+        "I want to crawl into a hole and disappear after that presentation, so embarrassing."
+      ]
+    }
+  ]
+}
