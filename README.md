@@ -1,4 +1,5 @@
 # ConvoRisk
+https://medium.com/@sarkaranusha0909/beyond-content-moderation-a-framework-for-emotional-safety-in-conversational-ai-bda2ae5c9af2
 
 **ConvoRisk — Emotional Dependency Scoring Framework for Multi-Turn Conversations**
 
